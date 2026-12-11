@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AI-powered scheduling platform with a REST API for managing tasks, habits, meeting buffers, and automatically optimizing calendar time for deep work and meetings. Reclaim integrates with Google Calendar and Outlook to protect focus time, improve meeting quality, and provide workforce scheduling analytics.
+Reclaim.ai is an AI‑powered scheduling platform that helps organizations move from reactive scheduling to proactive time optimization. It automates task, habit, and meeting‑buffer management while intelligently protecting focus time and improving meeting quality. The platform integrates with Google Calendar and Outlook, offering a REST API for programmatic control of scheduling, focus‑time protection, and detailed time‑use analytics. Reclaim’s AI surfaces recommendations, enables safe preview and approval of changes, and automates policy enforcement at scale, turning hidden time costs into measurable advantages for teams and enterprises.o protect focus time, improve meeting quality, and provide workforce scheduling analytics.
 
 **Areas:** Artificial Intelligence · Scheduling · Calendar · Productivity · Task · Habits · Time Management · Meetings · Focus Time
 
@@ -162,29 +162,48 @@ Everything profiled for Reclaim.ai is published on APIs.io rather than in this r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Reclaim Ai Webhooks](https://apis.io/asyncapis/reclaim-ai/reclaim-ai-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Reclaim Ai Agentic Access](https://apis.io/agentic-access/reclaim-ai/reclaim-ai-agentic-access/)
+- [Reclaim.ai Agentic Access](https://apis.io/agentic-access/reclaim-ai/reclaim-ai-agentic-access/)
 
-#### JSON Schema (13)
+#### JSON Schema (127)
 
 The data models the API reads and writes.
 
+- [AccountTimeSchemeCreateRequest](https://apis.io/schemas/reclaim-ai/reclaim-ai-account-time-scheme-create-request/)
+- [AccountTimeSchemePatchRequest](https://apis.io/schemas/reclaim-ai/reclaim-ai-account-time-scheme-patch-request/)
+- [AccountTimeSchemeView](https://apis.io/schemas/reclaim-ai/reclaim-ai-account-time-scheme-view/)
+- [ActionItemCreationRequest](https://apis.io/schemas/reclaim-ai/reclaim-ai-action-item-creation-request/)
+- [AddOnInsertableState](https://apis.io/schemas/reclaim-ai/reclaim-ai-add-on-insertable-state/)
+- [AnalyticsResultView](https://apis.io/schemas/reclaim-ai/reclaim-ai-analytics-result-view/)
+- [AnalyticsResults](https://apis.io/schemas/reclaim-ai/reclaim-ai-analytics-results/)
+- [AnonymousFlags](https://apis.io/schemas/reclaim-ai/reclaim-ai-anonymous-flags/)
+- [ApiKey](https://apis.io/schemas/reclaim-ai/reclaim-ai-api-key/)
+- [AsanaAttachedResource](https://apis.io/schemas/reclaim-ai/reclaim-ai-asana-attached-resource/)
+- [AsanaFormMetadata](https://apis.io/schemas/reclaim-ai/reclaim-ai-asana-form-metadata/)
+- [AsanaIntegration](https://apis.io/schemas/reclaim-ai/reclaim-ai-asana-integration/)
+- [AsanaIntegrationPatch](https://apis.io/schemas/reclaim-ai/reclaim-ai-asana-integration-patch/)
+- [AsanaSyncFormSubmission](https://apis.io/schemas/reclaim-ai/reclaim-ai-asana-sync-form-submission/)
+- [AsanaWidgetMetadata](https://apis.io/schemas/reclaim-ai/reclaim-ai-asana-widget-metadata/)
+- [AssistController.AvailabilityDiagnostics](https://apis.io/schemas/reclaim-ai/reclaim-ai-assist-controller-availability-diagnostics/)
+- [AssistantInteractionUpdate](https://apis.io/schemas/reclaim-ai/reclaim-ai-assistant-interaction-update/)
+- [AuthorizedDelegatedAccessView](https://apis.io/schemas/reclaim-ai/reclaim-ai-authorized-delegated-access-view/)
+- [BuildingView](https://apis.io/schemas/reclaim-ai/reclaim-ai-building-view/)
+- [BuildingsPage](https://apis.io/schemas/reclaim-ai/reclaim-ai-buildings-page/)
 - [Calendar](https://apis.io/schemas/reclaim-ai/reclaim-ai-calendar/)
-- [CalendarView](https://apis.io/schemas/reclaim-ai/reclaim-ai-calendarview/)
-- [Credential](https://apis.io/schemas/reclaim-ai/reclaim-ai-credential/)
-- [Event](https://apis.io/schemas/reclaim-ai/reclaim-ai-event/)
-- [FocusSettings](https://apis.io/schemas/reclaim-ai/reclaim-ai-focussettings/)
-- [Interaction](https://apis.io/schemas/reclaim-ai/reclaim-ai-interaction/)
-- [Notification](https://apis.io/schemas/reclaim-ai/reclaim-ai-notification/)
-- [SchedulePolicy](https://apis.io/schemas/reclaim-ai/reclaim-ai-schedulepolicy/)
-- [SlackSettings](https://apis.io/schemas/reclaim-ai/reclaim-ai-slacksettings/)
-- [Task](https://apis.io/schemas/reclaim-ai/reclaim-ai-task/)
-- [TimePolicy](https://apis.io/schemas/reclaim-ai/reclaim-ai-timepolicy/)
-- [User](https://apis.io/schemas/reclaim-ai/reclaim-ai-user/)
-- [UserView](https://apis.io/schemas/reclaim-ai/reclaim-ai-userview/)
+- [CalendarEntryView](https://apis.io/schemas/reclaim-ai/reclaim-ai-calendar-entry-view/)
+- [CalendarEventV2](https://apis.io/schemas/reclaim-ai/reclaim-ai-calendar-event-v2/)
+- [CalendarRequest](https://apis.io/schemas/reclaim-ai/reclaim-ai-calendar-request/)
+- [CalendarSync](https://apis.io/schemas/reclaim-ai/reclaim-ai-calendar-sync/)
+- …and 102 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -202,14 +221,14 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Reclaim Ai Calendar Example](https://apis.io/examples/reclaim-ai/reclaim-ai-calendar-example/)
-- [Reclaim Ai Credential Example](https://apis.io/examples/reclaim-ai/reclaim-ai-credential-example/)
-- [Reclaim Ai Event Example](https://apis.io/examples/reclaim-ai/reclaim-ai-event-example/)
-- [Reclaim Ai Focussettings Example](https://apis.io/examples/reclaim-ai/reclaim-ai-focussettings-example/)
-- [Reclaim Ai Notification Example](https://apis.io/examples/reclaim-ai/reclaim-ai-notification-example/)
-- [Reclaim Ai Task Example](https://apis.io/examples/reclaim-ai/reclaim-ai-task-example/)
-- [Reclaim Ai Timepolicy Example](https://apis.io/examples/reclaim-ai/reclaim-ai-timepolicy-example/)
-- [Reclaim Ai User Example](https://apis.io/examples/reclaim-ai/reclaim-ai-user-example/)
+- [Reclaim.ai Calendar Example](https://apis.io/examples/reclaim-ai/reclaim-ai-calendar-example/)
+- [Reclaim.ai Credential Example](https://apis.io/examples/reclaim-ai/reclaim-ai-credential-example/)
+- [Reclaim.ai Event Example](https://apis.io/examples/reclaim-ai/reclaim-ai-event-example/)
+- [Reclaim.ai Focussettings Example](https://apis.io/examples/reclaim-ai/reclaim-ai-focussettings-example/)
+- [Reclaim.ai Notification Example](https://apis.io/examples/reclaim-ai/reclaim-ai-notification-example/)
+- [Reclaim.ai Task Example](https://apis.io/examples/reclaim-ai/reclaim-ai-task-example/)
+- [Reclaim.ai Timepolicy Example](https://apis.io/examples/reclaim-ai/reclaim-ai-timepolicy-example/)
+- [Reclaim.ai User Example](https://apis.io/examples/reclaim-ai/reclaim-ai-user-example/)
 
 #### Collections (83)
 
@@ -242,45 +261,77 @@ Postman and Open Collection request collections.
 - [Reclaim account-time-schemes Enum Registry API](https://apis.io/collections/reclaim-ai/open-reclaim-ai-enum-registry-api/)
 - …and 58 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (83)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Reclaim.ai Account Time Schemes Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-account-time-schemes-api-phrasing-overlay/)
+- [Reclaim.ai Accounts Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-accounts-api-phrasing-overlay/)
+- [Reclaim.ai Action Items Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-action-items-api-phrasing-overlay/)
+- [Reclaim.ai Actions Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-actions-api-phrasing-overlay/)
+- [Reclaim.ai Admin Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-admin-api-phrasing-overlay/)
+- [Reclaim.ai Analytics Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-analytics-api-phrasing-overlay/)
+- [Reclaim.ai Anonymous Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-anonymous-api-phrasing-overlay/)
+- [Reclaim.ai Api Management Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-api-management-api-phrasing-overlay/)
+- [Reclaim.ai Asana Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-asana-api-phrasing-overlay/)
+- [Reclaim.ai Assist Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-assist-api-phrasing-overlay/)
+- [Reclaim.ai Assistant Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-assistant-api-phrasing-overlay/)
+- [Reclaim.ai Avatar Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-avatar-api-phrasing-overlay/)
+- [Reclaim.ai Aws Ses Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-aws-ses-api-phrasing-overlay/)
+- [Reclaim.ai Buildings Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-buildings-api-phrasing-overlay/)
+- [Reclaim.ai Calendars Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-calendars-api-phrasing-overlay/)
+- [Reclaim.ai Calendarsyncpolicy Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-calendarsyncpolicy-api-phrasing-overlay/)
+- [Reclaim.ai Changelog Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-changelog-api-phrasing-overlay/)
+- [Reclaim.ai Clickup Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-clickup-api-phrasing-overlay/)
+- [Reclaim.ai Clockwise Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-clockwise-api-phrasing-overlay/)
+- [Reclaim.ai Contacts Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-contacts-api-phrasing-overlay/)
+- [Reclaim.ai Credentials Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-credentials-api-phrasing-overlay/)
+- [Reclaim.ai Delegated Access Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-delegated-access-api-phrasing-overlay/)
+- [Reclaim.ai Effective Time Policy Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-effective-time-policy-api-phrasing-overlay/)
+- [Reclaim.ai Embed Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-embed-api-phrasing-overlay/)
+- [Reclaim.ai Enum Registry Api Phrasing Overlay](https://apis.io/overlays/reclaim-ai/reclaim-ai-enum-registry-api-phrasing-overlay/)
+- …and 58 more published on APIs.io
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Reclaim.ai — jsonschema rules](https://apis.io/rules/reclaim-ai/reclaim-ai-jsonschema-spectral-rules/)
+- [Reclaim.ai API Rules](https://apis.io/rules/reclaim-ai/reclaim-ai-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Reclaim Ai Authentication](https://apis.io/security/reclaim-ai/reclaim-ai-authentication/)
-- [Reclaim Ai Domain Security](https://apis.io/security/reclaim-ai/reclaim-ai-domain-security/)
-- [Reclaim Ai Trust Center](https://apis.io/security/reclaim-ai/reclaim-ai-trust-center/)
-- [Reclaim Ai Vulnerability Disclosure](https://apis.io/security/reclaim-ai/reclaim-ai-vulnerability-disclosure/)
+- [Reclaim.ai Authentication](https://apis.io/security/reclaim-ai/reclaim-ai-authentication/)
+- [Reclaim.ai Domain Security](https://apis.io/security/reclaim-ai/reclaim-ai-domain-security/)
+- [Reclaim.ai Trust Center](https://apis.io/security/reclaim-ai/reclaim-ai-trust-center/)
+- [Reclaim.ai Vulnerability Disclosure](https://apis.io/security/reclaim-ai/reclaim-ai-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Reclaim Ai Scopes](https://apis.io/scopes/reclaim-ai/reclaim-ai-scopes/)
+- [Reclaim.ai Scopes](https://apis.io/scopes/reclaim-ai/reclaim-ai-scopes/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Reclaim Ai Plans Pricing](https://apis.io/plans/reclaim-ai/reclaim-ai-plans-pricing/)
-- [Reclaim Ai Price Estimates](https://apis.io/plans/reclaim-ai/reclaim-ai-price-estimates/)
+- [Reclaim.ai Plans Pricing](https://apis.io/plans/reclaim-ai/reclaim-ai-plans-pricing/)
+- [Reclaim.ai Price Estimates](https://apis.io/plans/reclaim-ai/reclaim-ai-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Reclaim Ai Rate Limits](https://apis.io/rate-limits/reclaim-ai/reclaim-ai-rate-limits/)
+- [Reclaim.ai Rate Limits](https://apis.io/rate-limits/reclaim-ai/reclaim-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Reclaim Ai Finops](https://apis.io/finops/reclaim-ai/reclaim-ai-finops/)
+- [Reclaim.ai Finops](https://apis.io/finops/reclaim-ai/reclaim-ai-finops/)
 
 ## Where to find this API
 
@@ -288,24 +339,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://reclaim.ai/)
 - [Documentation](https://help.reclaim.ai/en)
+- [Getting started](https://help.reclaim.ai/en/articles/7830342-okta-sso-setup-guide-app-catalog)
 - [Pricing](https://reclaim.ai/pricing)
+- [Support](https://help.reclaim.ai/)
 - [Blog](https://reclaim.ai/blog)
+- [Security](https://reclaim.ai/security)
+- [Compliance](https://trust.reclaim.ai/)
+- [Terms of service](https://reclaim.ai/terms)
+- [Privacy policy](https://reclaim.ai/privacy)
 - [Status](https://status.reclaim.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 42.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 41.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 44.6 |
 | Contract governance | 9.8 |
-| Operational transparency | 31.6 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 50.0 |
+| Access clarity | 46.8 |
 
-**Agent readiness 25.1** — agent-aware
+**Agent readiness 24.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -330,6 +387,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 34.5** — Horizontal (data, software, accessibility, platform)
 
