@@ -174,7 +174,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Reclaim.ai Agentic Access](https://apis.io/agentic-access/reclaim-ai/reclaim-ai-agentic-access/)
 
-#### JSON Schema (127)
+#### JSON Schema (225)
 
 The data models the API reads and writes.
 
@@ -186,7 +186,10 @@ The data models the API reads and writes.
 - [AnalyticsResultView](https://apis.io/schemas/reclaim-ai/reclaim-ai-analytics-result-view/)
 - [AnalyticsResults](https://apis.io/schemas/reclaim-ai/reclaim-ai-analytics-results/)
 - [AnonymousFlags](https://apis.io/schemas/reclaim-ai/reclaim-ai-anonymous-flags/)
+- [AnonymousPartner](https://apis.io/schemas/reclaim-ai/reclaim-ai-anonymous-partner/)
 - [ApiKey](https://apis.io/schemas/reclaim-ai/reclaim-ai-api-key/)
+- [ApplyScheduleActionsRequest](https://apis.io/schemas/reclaim-ai/reclaim-ai-apply-schedule-actions-request/)
+- [ApplyScheduleActionsResponse](https://apis.io/schemas/reclaim-ai/reclaim-ai-apply-schedule-actions-response/)
 - [AsanaAttachedResource](https://apis.io/schemas/reclaim-ai/reclaim-ai-asana-attached-resource/)
 - [AsanaFormMetadata](https://apis.io/schemas/reclaim-ai/reclaim-ai-asana-form-metadata/)
 - [AsanaIntegration](https://apis.io/schemas/reclaim-ai/reclaim-ai-asana-integration/)
@@ -195,15 +198,12 @@ The data models the API reads and writes.
 - [AsanaWidgetMetadata](https://apis.io/schemas/reclaim-ai/reclaim-ai-asana-widget-metadata/)
 - [AssistController.AvailabilityDiagnostics](https://apis.io/schemas/reclaim-ai/reclaim-ai-assist-controller-availability-diagnostics/)
 - [AssistantInteractionUpdate](https://apis.io/schemas/reclaim-ai/reclaim-ai-assistant-interaction-update/)
+- [AttendeeResolutionView](https://apis.io/schemas/reclaim-ai/reclaim-ai-attendee-resolution-view/)
 - [AuthorizedDelegatedAccessView](https://apis.io/schemas/reclaim-ai/reclaim-ai-authorized-delegated-access-view/)
-- [BuildingView](https://apis.io/schemas/reclaim-ai/reclaim-ai-building-view/)
-- [BuildingsPage](https://apis.io/schemas/reclaim-ai/reclaim-ai-buildings-page/)
-- [Calendar](https://apis.io/schemas/reclaim-ai/reclaim-ai-calendar/)
-- [CalendarEntryView](https://apis.io/schemas/reclaim-ai/reclaim-ai-calendar-entry-view/)
-- [CalendarEventV2](https://apis.io/schemas/reclaim-ai/reclaim-ai-calendar-event-v2/)
-- [CalendarRequest](https://apis.io/schemas/reclaim-ai/reclaim-ai-calendar-request/)
-- [CalendarSync](https://apis.io/schemas/reclaim-ai/reclaim-ai-calendar-sync/)
-- …and 102 more published on APIs.io
+- [AvailablePolicyTypesResponse](https://apis.io/schemas/reclaim-ai/reclaim-ai-available-policy-types-response/)
+- [BasicTimeSchemeView](https://apis.io/schemas/reclaim-ai/reclaim-ai-basic-time-scheme-view/)
+- [BogusRequest](https://apis.io/schemas/reclaim-ai/reclaim-ai-bogus-request/)
+- …and 200 more published on APIs.io
 
 #### JSON-LD (1)
 
